@@ -1,0 +1,83 @@
+{
+  "liga_carta_normal": {
+    "metodo": "requests",
+    "status": 403,
+    "tamanho": 8272,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_carta_aa1": {
+    "metodo": "requests",
+    "status": 403,
+    "tamanho": 8272,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_carta_aa2": {
+    "metodo": "requests",
+    "status": 403,
+    "tamanho": 8272,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_colecao_op14": {
+    "metodo": "requests",
+    "status": 403,
+    "tamanho": 8272,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_colecao_eb05": {
+    "metodo": "requests",
+    "status": 403,
+    "tamanho": 8272,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "tcgcsv_categorias": {
+    "metodo": "requests",
+    "status": 200,
+    "tamanho": 57322,
+    "sinais_bloqueio": [],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "cardtrader_home": {
+    "metodo": "requests",
+    "status": 403,
+    "tamanho": 5303,
+    "sinais_bloqueio": [
+      "Just a moment",
+      "cloudflare"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "liga_carta_normal": {
+    "metodo": "navegador",
+    "status": 403,
+    "tamanho": 7520,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_carta_aa1": {
+    "metodo": "navegador",
+    "status": 403,
+    "tamanho": 6209,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_carta_aa2": {
+    "metodo": "navegador",
+    "status": 403,
+    "tamanho": 6209,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_colecao_op14": {
+    "metodo": "navegador",
+    "status": 403,
+    "tamanho": 6209,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  },
+  "liga_colecao_eb05": {
+    "metodo": "navegador",
+    "status": 403,
+    "tamanho": 6209,
+    "sinais_bloqueio": [
+      "cloudflare",
+      "Access denied"
+    ],
+    "tem_OP14_041": false,
+    "precos_R$": [],
+    "vars_js": []
+  }
+}
