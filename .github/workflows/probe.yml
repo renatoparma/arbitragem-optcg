@@ -1,0 +1,26 @@
+name: teste-viabilidade
+on:
+  push:
+    paths: ["probe/probe.py", ".github/workflows/probe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests playwright && python -m playwright install --with-deps chromium
+      - run: python probe/probe.py requests
+        continue-on-error: true
+      - run: python probe/probe.py navegador
+        continue-on-error: true
+      - name: salvar resultado no repositório
+        run: |
+          git config user.name "bot-arbitragem"
+          git config user.email "bot@users.noreply.github.com"
+          git add probe/
+          git commit -m "resultado do teste de viabilidade" || echo "nada novo"
+          git push
